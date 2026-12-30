@@ -1,6 +1,6 @@
 name = "erdos_107_lean4_bounds"
 version = "1.0.0"
-defaultTargets = ["Erdos107.AffineThreshold", "Erdos107.OrderedThreshold", "Erdos107.RankImplication", "Erdos107.GuardedReachability", "Erdos107.SupportInterpolation"]
+defaultTargets = ["Erdos107.AffineThreshold", "Erdos107.OrderedThreshold", "Erdos107.GuardedReachability", "Erdos107.SupportInterpolation"]
 
 [[require]]
 name = "mathlib"
